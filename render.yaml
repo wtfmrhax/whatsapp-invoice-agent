@@ -1,0 +1,17 @@
+# render.yaml - Configuración automática para Render
+services:
+  - type: web
+    name: whatsapp-invoice-agent
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: WHATSAPP_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_ID
+        sync: false
+      - key: VERIFY_TOKEN
+        value: mi_token_secreto_123
+      - key: NODE_ENV
+        value: production

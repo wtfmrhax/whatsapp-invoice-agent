@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-invoice-agent",
+  "version": "1.0.0",
+  "description": "Agente de WhatsApp para tracking de facturas y gastos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "tunnel": "npx ngrok http 3000"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.0",
+    "multer": "^1.4.5-lts.1",
+    "tesseract.js": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
